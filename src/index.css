@@ -115,7 +115,7 @@ code {
   top: 0;
   /* margin-bottom: 2rem; */
   overflow-x: auto;
-  height: 6rem;
+  /* height: 6rem; */
 }
 
 .login {

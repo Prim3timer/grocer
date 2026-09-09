@@ -81,7 +81,8 @@ const Register = () => {
     const v1 = USER_REGEX.test(state.user);
     const v2 = PWD_REGEX.test(state.pwd);
     const v3 = EMAIL_REGEX.test(state.email);
-    if (!v1 || !v2 || !v3) {
+    console.log(v1, v2)
+    if (!v1 || !v2 ) {
       dispatch({ type: ACTION.ERRMSG, payload: "Invalid Entry" });
       return;
     }
@@ -89,7 +90,7 @@ const Register = () => {
       const { user, pwd, email } = state;
       const response = await axios.post(
         REGISTER_URL,
-        JSON.stringify({ user, pwd, email }),
+        JSON.stringify({ user, pwd }),
         {
           headers: { "Content-Type": "application/json" },
           withCredentials: true,

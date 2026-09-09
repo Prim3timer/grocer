@@ -17,8 +17,13 @@ const Navbar = () => {
   const location = useLocation();
   const logout = useLogout();
   console.log(auth);
+  const path = location.pathname
   return (
-    <div className="navbar">
+    <div className="navbar"
+    style={{
+      height: path == "/login" || path == "/edit-item" || path == "/user-select" || path == "/create-item" || path == "/user-settings" ? "3rem"  : "6rem"
+    }}
+    >
       {auth.accessToken && location.pathname !== "/login" ? (
         multiLinks.map((link, i) => {
           const { id, name, path } = link;
