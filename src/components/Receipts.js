@@ -103,7 +103,7 @@ const Receipts = () => {
           }
         />
       </form>
-      <h3 className="header">Receipts ({transactions?.length})</h3>
+      <h3 className="header">{transactions?.length} Receipts </h3>
       {transactions &&
         transactions.map((transaction) => {
           // const theDay = new Date(transaction.date).toLocaleString("en-us", {

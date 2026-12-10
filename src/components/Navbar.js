@@ -1,15 +1,10 @@
 import { useState, useRef, useEffect, useContext, useReducer } from "react";
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faCheck, faLeftLong, faBars } from "@fortawesome/free-solid-svg-icons";
 import { Link, useNavigate, useLocation } from "react-router-dom";
 import AuthContext from "../context/authProvider";
-// import useAuth from "../hooks/useAuth";
 import useLogout from "../hooks/useLogout";
-// import SideBar from "./SideBar";
 import multiLinks from "./multiLinks";
 import initialState from "../store";
 import reducer from "../reducer";
-// import useWindowSize from "../hooks/useWindowSize";
 
 const Navbar = () => {
   const { auth } = useContext(AuthContext);
@@ -18,6 +13,8 @@ const Navbar = () => {
   const logout = useLogout();
   console.log(auth);
   const path = location.pathname
+
+
   return (
     <div className="navbar"
     style={{
@@ -26,9 +23,10 @@ const Navbar = () => {
     >
       {auth.accessToken && location.pathname !== "/login" ? (
         multiLinks.map((link, i) => {
+          
           const { id, name, path } = link;
           return (
-            <div className="paths" key={id}>
+            <div className="paths" key={id} style={{ textDecoration: path === location.pathname ? "underline" : "none" }}>
               <Link to={path} className="lining">
                 {name}
               </Link>

@@ -113,11 +113,7 @@ const Sales = () => {
           <button onClick={secondUnit}>unit 2</button>
         </article>
       )}
-      <h3 className="header">Sales</h3>
-      {/* <article className="measure-select-cont">
-        <button onClick={changeUnitMesure}>primary</button>
-        <button onClick={changeUnitMesure}>secondary</button>
-      </article> */}
+
       <form className="searcher" onSubmit={(e) => e.preventDefault()}>
         <input
           // id="invent-search"

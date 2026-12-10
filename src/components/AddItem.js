@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from "react";
 import axios from "../app/api/axios";
 
-const CreateItem = () => {
+const AddItem = () => {
   const itemRef = useRef();
   const now = new Date();
   const [name, setName] = useState("");
@@ -141,7 +141,7 @@ const CreateItem = () => {
 
   return (
     <div className="create-item">
-      <h3 className="header">Create Item</h3>
+      {/* <h3 className="header">Create Item</h3> */}
       <form id="create-item-form" onSubmit={(e) => handleSubmit(e)}>
         <label>
           Name:
@@ -282,4 +282,4 @@ const CreateItem = () => {
   );
 };
 
-export default CreateItem;
+export default AddItem;

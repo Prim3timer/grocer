@@ -82,7 +82,7 @@ const Inventory = () => {
 
   return state.inventItems ? (
     <div className="inventory">
-      <h3 className="header"> Inventory</h3>
+      <h3 className="header"> {state.inventItems.length} items</h3>
 
       <form
         className="searcher"

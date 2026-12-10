@@ -9,7 +9,7 @@ const Admin = () => {
   return (
     currentUsers && (
       <div className="admin">
-        <h4>Admin</h4>
+        {/* <h4>Admin</h4> */}
         <article className="gen-admin">
           <Link to="/all-sales">
             <button>All Sales</button>

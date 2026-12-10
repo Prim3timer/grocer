@@ -3,7 +3,7 @@ import { useState, useEffect, useContext, use } from "react";
 import { Routes, Route, Link, useNavigate } from "react-router-dom";
 import axios from "axios";
 import "./App.css";
-import CreateItem from "./components/CreateItem";
+import AddItem from "./components/AddItem";
 import ItemList from "./components/ItemList";
 import Navbar from "./components/Navbar";
 import Transactions from "./components/Transactions";
@@ -29,6 +29,7 @@ import AdminSales from "./components/AdminSales";
 import AllReceipts from "./components/AllReceipts";
 import AllSales from "./components/AllSales";
 import useAxiosPrivate from "./hooks/useAxiosPrivate";
+import multiLinks from "./components/multiLinks";
 
 function App() {
   const year = new Date().getFullYear();
@@ -38,6 +39,7 @@ function App() {
   const location = useLocation();
   const axiosPrivate = useAxiosPrivate();
 
+ 
   return (
     <main className="App">
       {location.pathname !== "/one-receipt" && <Navbar />}
@@ -74,7 +76,7 @@ function App() {
               <Route element={<RequiredAuth allowedRoles={[1984]} />}></Route>
 
               <Route element={<RequiredAuth allowedRoles={[5150]} />}>
-                <Route path="create-item" element={<CreateItem />} />
+                <Route path="create-item" element={<AddItem />} />
                 <Route path="sales" element={<Sales />} />
                 <Route path="edit-item" element={<EditItem />} />
                 <Route path="admin" element={<Admin />} />

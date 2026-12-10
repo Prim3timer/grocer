@@ -323,7 +323,7 @@ const Transactions = () => {
   return (
     <div className="trans-cont">
       <article className="title">
-        <h3 className="header">Transactions</h3>
+        {/* <h3 className="header">Transactions</h3> */}
 
         {state.transArray.length ? (
           <h3 className="item-counter">
