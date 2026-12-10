@@ -79,7 +79,8 @@ const ItemList = () => {
       <h3 className="header">{shopItems.length} items</h3>
       <form className="searcher">
         <input
-          placeholder="filter items"
+          placeholder="search items by name"
+          style={{ width: "90%" }}
           value={state.search}
           onChange={(e) =>
             dispatch({ type: "search", payload: e.target.value })
