@@ -110,7 +110,7 @@ const AdminSales = () => {
   return transactions.length ? (
     <div className="sales-cont">
       <h3 className="header">
-        {currentSelect && currentSelect.username}'s Sales
+        {currentSelect && currentSelect.username}'s Sales ({transactionArray.length})
       </h3>
       {/* <article className="measure-select-cont">
         <button onClick={changeUnitMesure}>primary</button>
