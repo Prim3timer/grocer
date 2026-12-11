@@ -129,7 +129,7 @@ const Receipts = () => {
                     }}
                     onClick={() => oneShow(transaction._id)}
                   >
-                    <h4 className="biz-name">{bizName}</h4>
+                    {/* <h4 className="biz-name">{bizName}</h4> */}
                     <section className="date-and-id">
                       <p>{theDay}</p>
                       {/* <p>{transaction._id}</p> */}
