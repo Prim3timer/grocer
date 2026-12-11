@@ -724,11 +724,11 @@ button {
   /* background-color: rebeccapurple; */
   display: flex;
   column-gap: .5rem;
-  justify-content: center;
+  justify-content: flex-start;
   /* grid-template-columns: repeat(10, 1fr); */
   /* background-color: rebeccapurple; */
   margin-bottom: 1rem;
-  /* width: 95%; */
+  width: 100%;
 }
 
 

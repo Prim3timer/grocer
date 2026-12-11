@@ -98,6 +98,7 @@ const Receipts = () => {
         <input
           placeholder="filter by date eg. yyyy-MM-dd"
           value={state.search}
+          style={{ width: "90%" }}
           onChange={(e) =>
             dispatch({ type: "search", payload: e.target.value })
           }

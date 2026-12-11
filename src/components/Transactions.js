@@ -443,10 +443,11 @@ const Transactions = () => {
       <section>
         {/* <fieldset className="field"> */}
         <form className="tran-form">
-          <article className="trans-add">
+          <article className="trans-add" >
             <input
               type="text"
               className="trans-search"
+              style={{width: '90%'}}
               placeholder="select item"
               ref={inputRef}
               onChange={(e) => handleAdd(e)}
