@@ -858,6 +858,7 @@ display: flex;
   /* background-color: red; */
   flex-direction: column;
   display: flex;
+  margin-bottom: 2rem;
 }
 
 .goods-container {

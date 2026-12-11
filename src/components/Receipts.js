@@ -202,14 +202,14 @@ const Receipts = () => {
                     </section>
                     {/* <h5>Cashier: {transaction.cashier}</h5> */}
                   </Link>
-                 {/* <h3
+                 <h3
                     onClick={(e) => assertain(transaction._id, e)}
                     style={{
                       textAlign: "center",
                     }}
                   >
                     <FaTrashAlt role="button" />
-                  </h3> */}
+                  </h3>
                 </article>
               ) : (
                 <p>"empty list"</p>
