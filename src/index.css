@@ -854,12 +854,18 @@ display: flex;
 .receipts {
   text-align: left;
   max-width: 80vw;
+  /* background-color: red; */
+  flex-direction: column;
+  row-gap: 2rem;
+  display: flex;
 }
 
 .goods-container {
+  /* row-gap: 1rem; */
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   column-gap: 1rem;
+  /* background-color: red; */
 }
 
 .good-outer {

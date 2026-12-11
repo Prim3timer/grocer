@@ -198,9 +198,6 @@ const Receipts = () => {
                           parseFloat(transaction.grandTotal).toFixed(2),
                         )}
                       </h4>
-                    </section>
-                    {/* <h5>Cashier: {transaction.cashier}</h5> */}
-                  </Link>
                   <h3
                     onClick={(e) => assertain(transaction._id, e)}
                     style={{
@@ -209,6 +206,9 @@ const Receipts = () => {
                   >
                     <FaTrashAlt role="button" />
                   </h3>
+                    </section>
+                    {/* <h5>Cashier: {transaction.cashier}</h5> */}
+                  </Link>
                   <br />
                 </article>
               ) : (
