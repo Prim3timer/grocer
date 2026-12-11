@@ -849,6 +849,7 @@ z-index: 10;
 display: flex;
   flex-direction: column;
   align-items: center;
+  /* row-gap: 4rem; */
 }
 
 .receipts {
@@ -856,11 +857,11 @@ display: flex;
   max-width: 80vw;
   /* background-color: red; */
   flex-direction: column;
-  row-gap: 2rem;
   display: flex;
 }
 
 .goods-container {
+  row-gap: 6rem;
   /* row-gap: 1rem; */
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -877,7 +878,7 @@ display: flex;
 
 .good-measure, .good-name {
   overflow-y: auto;
-
+  
 }
 .good-measure-span {
   /* background-color: red; */

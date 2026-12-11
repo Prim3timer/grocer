@@ -198,18 +198,18 @@ const Receipts = () => {
                           parseFloat(transaction.grandTotal).toFixed(2),
                         )}
                       </h4>
-                  <h3
+                 
+                    </section>
+                    {/* <h5>Cashier: {transaction.cashier}</h5> */}
+                  </Link>
+                 {/* <h3
                     onClick={(e) => assertain(transaction._id, e)}
                     style={{
                       textAlign: "center",
                     }}
                   >
                     <FaTrashAlt role="button" />
-                  </h3>
-                    </section>
-                    {/* <h5>Cashier: {transaction.cashier}</h5> */}
-                  </Link>
-                  <br />
+                  </h3> */}
                 </article>
               ) : (
                 <p>"empty list"</p>
